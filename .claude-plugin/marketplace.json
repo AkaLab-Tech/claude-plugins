@@ -11,8 +11,8 @@
       "source": {
         "source": "github",
         "repo": "AkaLab-Tech/atelier",
-        "ref": "v0.66.4",
-        "sha": "b4166c3b662b0c272ebb41b8ff410226891e2c5f"
+        "ref": "v0.66.5",
+        "sha": "4b21527ce227f0cc4f8c5b6b69295ecbd88e09ac"
       },
       "description": "An atelier of AI agents for autonomous software delivery",
       "homepage": "https://github.com/AkaLab-Tech/atelier",
